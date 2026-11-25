@@ -23,8 +23,8 @@ class AppointmentResource extends Resource
             Forms\Components\Select::make('project_id')->relationship('project', 'title')->searchable()->preload(),
             Forms\Components\TextInput::make('title')->required(),
             Forms\Components\Select::make('type')->options([
-                'site_visit' => 'Site Visit', 'measure' => 'Measure', 'install' => 'Install', 'punch' => 'Punch List', 'followup' => 'Follow-up',
-            ])->default('site_visit'),
+                'delivery' => 'Delivery', 'swap' => 'Swap', 'haul' => 'Haul-Off', 'site_visit' => 'Site Visit', 'followup' => 'Follow-up',
+            ])->default('delivery'),
             Forms\Components\DateTimePicker::make('starts_at')->required(),
             Forms\Components\DateTimePicker::make('ends_at'),
             Forms\Components\Select::make('status')->options([
