@@ -29,7 +29,7 @@ class ProductResource extends Resource
                 'fee' => 'Fees / Surcharges',
                 'tool' => 'Tools & Consumables',
             ]),
-            Forms\Components\TextInput::make('unit')->default('kit'),
+            Forms\Components\TextInput::make('unit')->default('each'),
             Forms\Components\TextInput::make('unit_cost')->numeric()->prefix('$'),
             Forms\Components\TextInput::make('unit_price')->numeric()->prefix('$'),
             Forms\Components\TextInput::make('stock_qty')->numeric()->integer()->default(0),
